@@ -52,6 +52,10 @@ for pair in "Spring:spring" "FullStack:fullstack"; do
   echo "  $name: $(rscode --profile "$name" --list-extensions | wc -l | tr -d ' ')개"
 done
 
+# RSCode 버그 우회. RSCode가 고쳐지면 이 두 줄과 스크립트를 삭제한다.
+echo "  Java Quick Fix 패치:"
+"$REPO/patch-java-quickfix.sh"
+
 say 6/6 "프로필이 Default 설정을 공유하도록 연결"
 echo "RSCode를 완전히 종료(⌘Q)한 뒤 Enter를 누르세요."
 read -r

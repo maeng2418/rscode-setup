@@ -33,6 +33,19 @@ cd ~/rscode-setup && ./install.sh
 | Spring | Java/Spring Boot |
 | FullStack | 전부 |
 
+## Java Quick Fix가 반영되지 않을 때
+
+```bash
+./patch-java-quickfix.sh
+```
+
+실행 후 RSCode에서 `Developer: Reload Window`를 실행한다.
+
+- 원인: RSCode(1.151.0에서 확인)가 `redhat.java`의 `resolveCodeAction`에 취소 토큰을 넘기지 않아 오류가 난다.
+- `install.sh`가 자동으로 적용한다. Java 확장이 업데이트되면 패치가 사라지므로 다시 실행한다.
+- 원본은 확장 폴더의 `dist/extension.js.bak-quickfix`에 백업된다.
+- RSCode에서 버그가 고쳐지면 스크립트와 `install.sh`의 호출을 삭제한다.
+
 ## 여기 없는 것
 
 - 프로젝트별 설정(`.vscode/`, `.prettierrc`)은 각 프로젝트 레포에서 관리한다.
