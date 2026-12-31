@@ -1,0 +1,11 @@
+anthropic.claude-code
+bradlc.vscode-tailwindcss
+dbaeumer.vscode-eslint
+dsznajder.es7-react-js-snippets
+esbenp.prettier-vscode
+formulahendry.auto-rename-tag
+jock.svg
+ms-azuretools.vscode-containers
+oderwat.indent-rainbow
+streetsidesoftware.code-spell-checker
+yzhang.markdown-all-in-one

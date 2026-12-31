@@ -1,0 +1,15 @@
+{
+  "emmet.triggerExpansionOnTab": true,
+  "notebook.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.tabSize": 2,
+  "editor.insertSpaces": false,
+  "eslint.workingDirectories": [{ "mode": "auto" }],
+  "claudeCode.preferredLocation": "panel",
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": { "source.fixAll.eslint": "explicit" },
+  "reactSnippets.settings.prettierEnabled": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "claudeCode.newLook": true,
+  "redhat.telemetry.enabled": true,
+}
