@@ -1,8 +1,11 @@
 anthropic.claude-code
+docker.docker
 jock.svg
 ms-azuretools.vscode-containers
+ms-kubernetes-tools.vscode-kubernetes-tools
 oderwat.indent-rainbow
 redhat.java
+redhat.vscode-yaml
 streetsidesoftware.code-spell-checker
 vmware.vscode-boot-dev-pack
 vmware.vscode-spring-boot

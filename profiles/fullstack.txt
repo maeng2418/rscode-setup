@@ -1,13 +1,16 @@
 anthropic.claude-code
 bradlc.vscode-tailwindcss
 dbaeumer.vscode-eslint
+docker.docker
 esbenp.prettier-vscode
 formulahendry.auto-rename-tag
 jock.svg
 ms-azuretools.vscode-containers
+ms-kubernetes-tools.vscode-kubernetes-tools
 oderwat.indent-rainbow
 r5n.es-js-snippets
 redhat.java
+redhat.vscode-yaml
 streetsidesoftware.code-spell-checker
 vmware.vscode-boot-dev-pack
 vmware.vscode-spring-boot
